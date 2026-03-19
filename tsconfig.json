@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json.schemastore.org/tsconfig",
+  // Visit https://aka.ms/tsconfig to read more about this file
+  "compilerOptions": {
+    // File Layout
+     "rootDir": "./src",
+     "outDir": "./dist",
+     "module": "preserve",
+     "target": "es2023",
+     "moduleResolution": "bundler",
+  
+      "esModuleInterop": true,
+    
+
+       "strict": true,
+       "sourceMap": true,
+        "inlineSources": true,
+        "skipLibCheck": true,
+        "resolveJsonModule": true,   
+     "types": ["node"],     
+    // Stricter Typechecking Options
+    //"ignoreDeprecations": "6.0"  , // 👈 silencia el warning
+
+    "baseUrl": "./src",
+    "paths": {
+      "@/*":["src/*"],
+      "@routes/*": ["routes/*"],
+      "@services/*": ["services/*"],
+      
+    }
+
+  },
+  "include": ["src/**/*.ts", "src/index.ts"],
+  "exclude": ["node_modules", "dist"],
+  "tsc-alias": {
+    "resolveFullPaths": true,
+    "addExtensions": true
+  }
+
+}

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Poro Body (Fluffy white ball) -->
+  <path d="M 20 60 Q 15 45 30 35 Q 50 15 70 35 Q 85 45 80 60 Q 95 75 80 85 Q 70 95 50 95 Q 30 95 20 85 Q 5 75 20 60" fill="#e8e8e8"/>
+  <circle cx="50" cy="60" r="35" fill="#ffffff"/>
+  
+  <!-- Horns (Brown) -->
+  <path d="M 30 35 Q 10 10 5 25 Q 15 35 30 35 Z" fill="#8b5a2b"/>
+  <path d="M 70 35 Q 90 10 95 25 Q 85 35 70 35 Z" fill="#8b5a2b"/>
+  
+  <!-- Eyes (Black) -->
+  <circle cx="38" cy="50" r="4.5" fill="#111111"/>
+  <circle cx="62" cy="50" r="4.5" fill="#111111"/>
+  
+  <!-- Belly fluff overlap -->
+  <path d="M 40 60 Q 50 65 60 60" stroke="#f0e6d2" stroke-width="2" fill="none"/>
+
+  <!-- Tongue (Pink, hanging out) -->
+  <path d="M 43 62 Q 50 90 57 62 Z" fill="#ff69b4"/>
+  <path d="M 50 62 L 50 80" stroke="#d1478e" stroke-width="1.5" fill="none"/>
+  
+  <!-- Feet (Brown) -->
+  <circle cx="32" cy="85" r="5" fill="#5c3a21"/>
+  <circle cx="68" cy="85" r="5" fill="#5c3a21"/>
+</svg>
