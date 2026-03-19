@@ -21,10 +21,15 @@ export const GET_CHAMPION_DETAILS = gql`
   query GetChampionDetails($id: String!) {
     getChampion(id: $id) {
       id
+      key
       name
       title
       blurb
+      lore
       tags
+      image {
+        full
+      }
       info {
         attack
         defense
@@ -47,6 +52,23 @@ export const GET_CHAMPION_DETAILS = gql`
         name
         chromas
         splashUrl
+      }
+      spells {
+        id
+        name
+        description
+        cooldownBurn
+        costBurn
+        image {
+          full
+        }
+      }
+      passive {
+        name
+        description
+        image {
+          full
+        }
       }
     }
   }

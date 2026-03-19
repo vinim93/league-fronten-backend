@@ -101,7 +101,7 @@ const ChampionList = () => {
         <Typography color="text.secondary" align="center">No se encontraron campeones para "{searchTerm}".</Typography>
       ) : (
         <motion.div key={page} variants={containerVariants} initial="hidden" animate="show">
-          <Box sx={{ display: 'grid', gridTemplateColumns: { xs: 'repeat(2, 1fr)', sm: 'repeat(4, 1fr)', md: 'repeat(6, 1fr)', lg: 'repeat(8, 1fr)', xl: 'repeat(10, 1fr)' }, gap: 3 }}>
+          <Box sx={{ display: 'grid', gridTemplateColumns: { xs: 'repeat(1, 1fr)', sm: 'repeat(1, 1fr)', md: 'repeat(2, 1fr)', lg: 'repeat(3, 1fr)', xl: 'repeat(4, 1fr)' }, gap: 4 }}>
             {displayedChampions.map((champion) => (
               <Box key={champion.id} sx={{ display: 'flex', flexDirection: 'column', height: '100%' }}>
                  <ChampionCard champion={champion} onClick={setSelectedChampion} />

@@ -16,9 +16,9 @@ const ChampionCard = ({ champion, onClick }) => {
         <CardActionArea sx={{ flexGrow: 1, display: 'flex', flexDirection: 'column', alignItems: 'stretch', justifyContent: 'flex-start' }}>
           <CardMedia
             component="img"
-            image={`https://ddragon.leagueoflegends.com/cdn/img/champion/loading/${champion.id}_0.jpg`}
+            image={`https://ddragon.leagueoflegends.com/cdn/img/champion/splash/${champion.id}_0.jpg`}
             alt={champion.name}
-            sx={{ width: '100%', height: 'auto', display: 'block' }}
+            sx={{ width: '100%', height: '120px', objectFit: 'cover', objectPosition: 'top center', display: 'block' }}
           />
           <CardContent sx={{ flexGrow: 1, display: 'flex', flexDirection: 'column', width: '100%', boxSizing: 'border-box' }}>
             <Typography variant="h5" component="div" color="primary" sx={{ fontWeight: 'bold', whiteSpace: 'normal', wordBreak: 'break-word' }}>

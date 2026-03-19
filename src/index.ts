@@ -22,7 +22,8 @@ app.use(express.json());
 const servidor = new ApolloServer({ 
     typeDefs, 
     resolvers,
-    plugins:[ApolloServerPluginLandingPageLocalDefault()]
+    introspection: true,
+    plugins: [ApolloServerPluginLandingPageLocalDefault({ embed: true })]
 });
 
 let apolloStarted = false;

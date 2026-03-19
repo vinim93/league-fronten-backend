@@ -1,4 +1,6 @@
 import axios from "axios";
+import dotenv from "dotenv";
+dotenv.config();
 const URLBASE = process.env.URLAPI;
 export const resolvers = {
     Query: {

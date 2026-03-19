@@ -48,25 +48,53 @@ export const typeDefs = gql `
     attackspeed: Float
   }
 
+  type ChampionImageInfo {
+    full: String
+    sprite: String
+    group: String
+    x: Int
+    y: Int
+    w: Int
+    h: Int
+  }
+
+  type ChampionPassive {
+    name: String
+    description: String
+    image: ChampionImageInfo
+  }
+
+  type ChampionSpell {
+    id: String
+    name: String
+    description: String
+    cooldownBurn: String
+    costBurn: String
+    image: ChampionImageInfo
+  }
+
   type Champion {
     id: String
     key: String
     name: String
     title: String
     blurb: String
+    lore: String
     info: ChampionInfo
     image: ChampionImage
     tags: [String]
     partype: String
     stats: ChampionStats
-    skins: [ChampionSkin] 
+    skins: [ChampionSkin]
+    spells: [ChampionSpell]
+    passive: ChampionPassive
   }
 
   type Query {
-    # Devuelve todos los campeones
+   
     getAllChampions: [Champion]
 
-    # Devuelve un campeón específico por ID (ejemplo: "Aatrox")
+    
     getChampion(id: String!): Champion
   }
 `;
